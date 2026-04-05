@@ -28,11 +28,22 @@ cp .env.example .env
 
 ## Usage
 
+### 自动模式（Claude-like）
+智能体自动运行，无需人工干预：
 ```bash
 npm start
 ```
 
-The agent will autonomously browse https://quotes.toscrape.com/ and decide what actions to take.
+### 交互模式（GPT-chat-like）
+每一步后都可以给 AI 指令或让它自动决定：
+```bash
+npm run interactive
+```
+
+**交互模式使用：**
+- 按 Enter：让 AI 自动决定下一步
+- 输入指令：例如 "点击 love 标签"、"查找关于爱情的名言"
+- 输入 "quit"：退出程序
 
 ## How It Works
 
